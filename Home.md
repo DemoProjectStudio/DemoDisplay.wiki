@@ -32,3 +32,6 @@ The config.yml file will be automatically generated on first run.
 Use the /dd select command to select a block.
 Place an item in your hand and use the /dd confirm command to display it floating.
 Adjust the height and rotation using the /dd up <value> and /dd spin [on|off] commands.
+
+
+[VIDEO TUTORIAL](https://youtu.be/pAFwoCYw-44)
